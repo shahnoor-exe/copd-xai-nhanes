@@ -1,0 +1,32 @@
+{
+  "models": {
+    "Logistic Reg.": {
+      "train_final_s": 0.09,
+      "tune_total_s": 7.63,
+      "inference_ms_per_patient": 9.84
+    },
+    "Random Forest": {
+      "train_final_s": 2.11,
+      "tune_total_s": 308.44,
+      "inference_ms_per_patient": 39.24
+    },
+    "XGBoost": {
+      "train_final_s": 0.21,
+      "tune_total_s": 13.41,
+      "inference_ms_per_patient": 10.16
+    },
+    "SVM (RBF)": {
+      "train_final_s": 7.4,
+      "tune_total_s": 98.51,
+      "inference_ms_per_patient": 10.54
+    },
+    "MLP": {
+      "train_final_s": 3.08,
+      "tune_total_s": 334.61,
+      "inference_ms_per_patient": 10.64
+    }
+  },
+  "best_model": "SVM (RBF)",
+  "best_train_s": 7.4,
+  "best_inference_ms": 10.54
+}

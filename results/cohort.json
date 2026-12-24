@@ -1,0 +1,115 @@
+{
+  "n_adults_40_79": 10536,
+  "n_acceptable_spirometry": 8002,
+  "n_excluded_missing_height": 36,
+  "N": 7966,
+  "obstructed_n": 1237,
+  "obstructed_pct": 15.5,
+  "no_obstr_n": 6729,
+  "no_obstr_pct": 84.5,
+  "post_bd_tested_n": 764,
+  "post_bd_only_n": 7186,
+  "post_bd_only_obstr_n": 457,
+  "post_bd_only_obstr_pct": 6.4,
+  "gold_counts": {
+    "1": 628,
+    "2": 519,
+    "3": 87,
+    "4": 3
+  },
+  "overall": {
+    "n": 7966,
+    "pct_of_total": 100.0,
+    "age_mean": 56.9,
+    "age_sd": 10.8,
+    "female_n": 4014,
+    "female_pct": 50.4,
+    "current_smoker_pct": 20.2,
+    "bmi_mean": 29.5,
+    "bmi_sd": 6.5
+  },
+  "no_obstr": {
+    "n": 6729,
+    "pct_of_total": 84.5,
+    "age_mean": 55.8,
+    "age_sd": 10.5,
+    "female_n": 3571,
+    "female_pct": 53.1,
+    "current_smoker_pct": 17.1,
+    "bmi_mean": 29.8,
+    "bmi_sd": 6.6
+  },
+  "obstr": {
+    "n": 1237,
+    "pct_of_total": 15.5,
+    "age_mean": 63.0,
+    "age_sd": 10.2,
+    "female_n": 443,
+    "female_pct": 35.8,
+    "current_smoker_pct": 37.0,
+    "bmi_mean": 27.9,
+    "bmi_sd": 6.0
+  },
+  "split_internal_counts": {
+    "train": 6372,
+    "test": 1594
+  },
+  "split_crosscycle_counts": {
+    "train_2007_2010": 5461,
+    "test_2011_2012": 2505
+  },
+  "missingness": {
+    "age": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "female": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "bmi": {
+      "n_missing": 12,
+      "pct_missing": 0.15
+    },
+    "smoking_status": {
+      "n_missing": 6,
+      "pct_missing": 0.08
+    },
+    "current_smoker": {
+      "n_missing": 6,
+      "pct_missing": 0.08
+    },
+    "pack_years": {
+      "n_missing": 159,
+      "pct_missing": 2.0
+    },
+    "cough": {
+      "n_missing": 5,
+      "pct_missing": 0.06
+    },
+    "phlegm": {
+      "n_missing": 3,
+      "pct_missing": 0.04
+    },
+    "wheeze": {
+      "n_missing": 2,
+      "pct_missing": 0.03
+    },
+    "dyspnoea": {
+      "n_missing": 6,
+      "pct_missing": 0.08
+    },
+    "prior_bronch_emph": {
+      "n_missing": 1,
+      "pct_missing": 0.01
+    },
+    "fvc_pct_pred": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "fev1_pct_pred": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  }
+}

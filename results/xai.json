@@ -1,0 +1,82 @@
+{
+  "tree_model_explained": "Random Forest",
+  "best_overall_t1_model": "SVM (RBF)",
+  "n_test_explained": 1594,
+  "n_lime_sampled": 200,
+  "top_features": [
+    {
+      "feature": "age",
+      "display_name": "Age (years)",
+      "mean_abs_shap": 0.0456,
+      "spearman_val_vs_shap": 0.94,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "age_x_packyears",
+      "display_name": "Age \u00d7 pack-years",
+      "mean_abs_shap": 0.0283,
+      "spearman_val_vs_shap": 0.764,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "pack_years",
+      "display_name": "Smoking pack-years",
+      "mean_abs_shap": 0.02,
+      "spearman_val_vs_shap": 0.789,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "age_x_smoker",
+      "display_name": "Age \u00d7 current smoker",
+      "mean_abs_shap": 0.0174,
+      "spearman_val_vs_shap": 0.416,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "bmi",
+      "display_name": "BMI (kg/m\u00b2)",
+      "mean_abs_shap": 0.0163,
+      "spearman_val_vs_shap": -0.925,
+      "direction": "higher values decrease predicted obstruction risk"
+    },
+    {
+      "feature": "smoking_status",
+      "display_name": "Smoking status",
+      "mean_abs_shap": 0.0148,
+      "spearman_val_vs_shap": 0.898,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "female",
+      "display_name": "Female sex",
+      "mean_abs_shap": 0.0136,
+      "spearman_val_vs_shap": -0.866,
+      "direction": "higher values decrease predicted obstruction risk"
+    },
+    {
+      "feature": "ever_smoker",
+      "display_name": "Ever smoked (\u2265100 cigs)",
+      "mean_abs_shap": 0.0125,
+      "spearman_val_vs_shap": 0.866,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "symptom_score",
+      "display_name": "Symptom score",
+      "mean_abs_shap": 0.0113,
+      "spearman_val_vs_shap": 0.864,
+      "direction": "higher values increase predicted obstruction risk"
+    },
+    {
+      "feature": "wheeze",
+      "display_name": "Wheezing (past 12 mo)",
+      "mean_abs_shap": 0.0107,
+      "spearman_val_vs_shap": 0.582,
+      "direction": "higher values increase predicted obstruction risk"
+    }
+  ],
+  "lime_shap_top3_agreement_pct": 68.8,
+  "lime_shap_top5_agreement_pct": 70.5,
+  "bootstrap_rank_corr_mean": 1.0,
+  "bootstrap_rank_corr_sd": 0.001
+}

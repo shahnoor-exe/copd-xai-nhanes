@@ -1,0 +1,10 @@
+feature,source,T1_screening,T2_full_pft,T3a_reduced_with_FVC,T3b_clinical_only,notes
+age,DEMO,Yes,Yes,Yes,Yes,Years (40-79)
+female,DEMO,Yes,Yes,Yes,Yes,Binary sex indicator (RIAGENDR==2)
+bmi,BMX,Yes,Yes,Yes,Yes,Body mass index (kg/m^2)
+smoking_status / current_smoker / ever_smoker,SMQ,Yes,Yes,Yes,Yes,Derived with skip-pattern rules
+pack_years,SMQ,Yes,Yes,Yes,Yes,Cigarettes/day / 20 * smoking years
+"cough, phlegm, wheeze, dyspnoea",RDQ/CDQ,Yes,Yes,Yes,Yes,Respiratory symptom indicators
+prior_bronch_emph,MCQ,No (Ablation),No,No,No,Prior clinician bronchitis/emphysema excluded from main tasks
+fvc_pct_pred,SPX/Hankinson,No,Yes,Yes,No,Post-BD FVC % pred (else pre-BD); T3a vs T3b check
+"fev1_L, fvc_L, fev1_fvc_ratio, fev1_pct_pred",SPX/Hankinson,No,Yes,No,No,Label-defining spirometry (T2 upper-bound sanity check only)

@@ -1,0 +1,10 @@
+data/
+models/
+__pycache__/
+*.pyc
+*.parquet
+*.XPT
+*.xpt
+*.joblib
+*.npz
+.DS_Store

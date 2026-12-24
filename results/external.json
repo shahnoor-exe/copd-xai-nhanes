@@ -1,0 +1,20 @@
+{
+  "best_model": "SVM (RBF)",
+  "n_train_2007_2010": 5461,
+  "n_test_2011_2012": 2505,
+  "obstr_test_n": 361,
+  "obstr_test_pct": 14.4,
+  "auroc": 79.7,
+  "auroc_ci": [
+    77.4,
+    82.0
+  ],
+  "auprc": 43.2,
+  "internal_auroc": 80.5,
+  "delta_auroc": -0.8,
+  "calibration_slope_raw": 0.96,
+  "calibration_slope_cal": 0.92,
+  "brier_raw": 0.104,
+  "brier_cal": 0.104,
+  "robustness_label": "good"
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620">
+
+    <defs>
+      <style>
+        .src  { fill: #EBF4FF; stroke: #1E4E8C; stroke-width: 2.0; }
+        .t1   { fill: #E6F4EE; stroke: #1B6B4A; stroke-width: 2.0; }
+        .t2   { fill: #FFF8E6; stroke: #B7791F; stroke-width: 2.0; }
+        .t3   { fill: #F3EEFF; stroke: #553C9A; stroke-width: 2.0; }
+        .out  { fill: #EDF2F7; stroke: #2D3748; stroke-width: 2.0; }
+        .line { fill: none; stroke: #2D3748; stroke-width: 2.2; stroke-linejoin: round; }
+        .tb { font-family: Arial, Helvetica, sans-serif; font-size: 15.5px; font-weight: bold; fill: #102A43; text-anchor: middle; }
+        .sub { font-family: Arial, Helvetica, sans-serif; font-size: 13.5px; fill: #334E68; text-anchor: middle; }
+      </style>
+      <marker id="arr6" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 0 1 L 9 5 L 0 9 z" fill="#2D3748"/>
+      </marker>
+    </defs>
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    
+<rect class="src" x="24" y="232" width="260" height="156" rx="10" ry="10"/>
+<text class="tb" x="154.0" y="282.0">All NHANES variables</text>
+<text class="sub" x="154.0" y="304.0">Demographics, BMI,</text>
+<text class="sub" x="154.0" y="326.0">smoking, symptoms,</text>
+<text class="sub" x="154.0" y="348.0">MCQ, spirometry (SPX)</text>
+<rect class="t1" x="386" y="36" width="390" height="140" rx="10" ry="10"/>
+<text class="tb" x="581.0" y="89.0">T1: Screening (Main)</text>
+<text class="sub" x="581.0" y="111.0">No spirometry inputs;</text>
+<text class="sub" x="581.0" y="133.0">prior diagnosis excluded (ablation)</text>
+<rect class="t2" x="386" y="240" width="390" height="140" rx="10" ry="10"/>
+<text class="tb" x="581.0" y="293.0">T2: Severity full PFT</text>
+<text class="sub" x="581.0" y="315.0">Includes FEV1, FVC, FEV1/FVC;</text>
+<text class="sub" x="581.0" y="337.0">deterministic sanity check only</text>
+<rect class="t3" x="386" y="444" width="390" height="140" rx="10" ry="10"/>
+<text class="tb" x="581.0" y="497.0">T3a / T3b: Severity reduced</text>
+<text class="sub" x="581.0" y="519.0">No FEV1 or FEV1/FVC;</text>
+<text class="sub" x="581.0" y="541.0">T3a with FVC % pred vs. T3b clinical only</text>
+<rect class="out" x="890" y="48" width="320" height="116" rx="10" ry="10"/>
+<text class="tb" x="1050.0" y="89.0">Binary outcome</text>
+<text class="sub" x="1050.0" y="111.0">Airflow obstruction (yes/no):</text>
+<text class="sub" x="1050.0" y="133.0">FEV1/FVC < 0.70</text>
+<rect class="out" x="890" y="342" width="320" height="140" rx="10" ry="10"/>
+<text class="tb" x="1050.0" y="395.0">Ordinal outcome</text>
+<text class="sub" x="1050.0" y="417.0">GOLD severity grades 1–4</text>
+<text class="sub" x="1050.0" y="439.0">among obstructed participants</text>
+<path class="line" d="M 284,270 L 336,270 L 336,106 L 384,106" marker-end="url(#arr6)"/>
+<path class="line" d="M 284,310 L 384,310" marker-end="url(#arr6)"/>
+<path class="line" d="M 284,350 L 336,350 L 336,514 L 384,514" marker-end="url(#arr6)"/>
+<path class="line" d="M 776,106 L 888,106" marker-end="url(#arr6)"/>
+<path class="line" d="M 776,310 L 832,310 L 832,388 L 888,388" marker-end="url(#arr6)"/>
+<path class="line" d="M 776,514 L 832,514 L 832,436 L 888,436" marker-end="url(#arr6)"/>
+</svg>

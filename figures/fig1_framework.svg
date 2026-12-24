@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680">
+
+    <defs>
+      <style>
+        .data { fill: #EBF4FF; stroke: #1E4E8C; stroke-width: 2.0; }
+        .audit { fill: #FFF8E6; stroke: #B7791F; stroke-width: 2.0; }
+        .proc { fill: #E6F4EE; stroke: #1B6B4A; stroke-width: 2.0; }
+        .eval { fill: #F3EEFF; stroke: #553C9A; stroke-width: 2.0; }
+        .cds  { fill: #EDF2F7; stroke: #2D3748; stroke-width: 2.0; }
+        .line { fill: none; stroke: #2D3748; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+        .tb { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; fill: #102A43; text-anchor: middle; }
+        .sub { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #334E68; text-anchor: middle; }
+      </style>
+      <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M 0 1 L 9 5 L 0 9 z" fill="#2D3748"/>
+      </marker>
+    </defs>
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    
+<rect class="data" x="24" y="28" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="160.0" y="71.0">1. NHANES 2007–2012</text>
+<text class="sub" x="160.0" y="92.0">DEMO, BMX, SMQ, RDQ,</text>
+<text class="sub" x="160.0" y="113.0">CDQ, MCQ, SPX</text>
+<rect class="data" x="344" y="28" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="480.0" y="71.0">2. Merge by SEQN</text>
+<text class="sub" x="480.0" y="92.0">Adults aged 40–79,</text>
+<text class="sub" x="480.0" y="113.0">acceptable spirometry</text>
+<rect class="data" x="664" y="28" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="800.0" y="71.0">3. Label definition</text>
+<text class="sub" x="800.0" y="92.0">FEV1/FVC < 0.70,</text>
+<text class="sub" x="800.0" y="113.0">GOLD grades 1–4</text>
+<rect class="audit" x="984" y="28" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="1120.0" y="71.0">4. Feature audit</text>
+<text class="sub" x="1120.0" y="92.0">Leakage control:</text>
+<text class="sub" x="1120.0" y="113.0">T1 / T2 / T3a / T3b</text>
+<rect class="proc" x="984" y="272" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="1120.0" y="315.0">5. Participant-level split</text>
+<text class="sub" x="1120.0" y="336.0">80/20 stratified +</text>
+<text class="sub" x="1120.0" y="357.0">cross-cycle (2011–2012)</text>
+<rect class="proc" x="664" y="272" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="800.0" y="315.0">6. Fold-contained prep.</text>
+<text class="sub" x="800.0" y="336.0">Median/mode impute,</text>
+<text class="sub" x="800.0" y="357.0">scale, derived features</text>
+<rect class="proc" x="344" y="272" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="480.0" y="315.0">7. Five model families</text>
+<text class="sub" x="480.0" y="336.0">LR, RF, XGBoost,</text>
+<text class="sub" x="480.0" y="357.0">SVM-RBF, PyTorch MLP</text>
+<rect class="proc" x="24" y="272" width="272" height="118" rx="10" ry="10"/>
+<text class="tb" x="160.0" y="315.0">8. Hyperparameter tuning</text>
+<text class="sub" x="160.0" y="336.0">Randomised search,</text>
+<text class="sub" x="160.0" y="357.0">5-fold stratified CV</text>
+<rect class="eval" x="24" y="520" width="380" height="122" rx="10" ry="10"/>
+<text class="tb" x="214.0" y="565.0">9. Internal & external evaluation</text>
+<text class="sub" x="214.0" y="586.0">AUROC, AUPRC, QWK, Brier,</text>
+<text class="sub" x="214.0" y="607.0">1000× bootstrap CI, isotonic cal.</text>
+<rect class="eval" x="450" y="520" width="380" height="122" rx="10" ry="10"/>
+<text class="tb" x="640.0" y="565.0">10. Explainability analysis</text>
+<text class="sub" x="640.0" y="586.0">SHAP TreeExplainer, LIME</text>
+<text class="sub" x="640.0" y="607.0">agreement, bootstrap stability</text>
+<rect class="cds" x="876" y="520" width="380" height="122" rx="10" ry="10"/>
+<text class="tb" x="1066.0" y="565.0">11. Streamlit CDS prototype</text>
+<text class="sub" x="1066.0" y="586.0">Calibrated risk gauge, GOLD grade,</text>
+<text class="sub" x="1066.0" y="607.0">SHAP waterfall (non-diagnostic)</text>
+<path class="line" d="M 296,87 L 342,87" marker-end="url(#arr)"/>
+<path class="line" d="M 616,87 L 662,87" marker-end="url(#arr)"/>
+<path class="line" d="M 936,87 L 982,87" marker-end="url(#arr)"/>
+<path class="line" d="M 1120,146 L 1120,270" marker-end="url(#arr)"/>
+<path class="line" d="M 984,331 L 938,331" marker-end="url(#arr)"/>
+<path class="line" d="M 664,331 L 618,331" marker-end="url(#arr)"/>
+<path class="line" d="M 344,331 L 298,331" marker-end="url(#arr)"/>
+<path class="line" d="M 160,390 L 160,518" marker-end="url(#arr)"/>
+<path class="line" d="M 404,581 L 448,581" marker-end="url(#arr)"/>
+<path class="line" d="M 830,581 L 874,581" marker-end="url(#arr)"/>
+</svg>

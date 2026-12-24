@@ -1,0 +1,52 @@
+{
+  "baseline_auroc": 80.5,
+  "remove_smoking": {
+    "auroc": 77.9,
+    "delta_auroc_pct_pts": -2.6,
+    "delta_ci": [
+      -4.5,
+      -0.9
+    ]
+  },
+  "remove_symptoms": {
+    "auroc": 78.5,
+    "delta_auroc_pct_pts": -2.0,
+    "delta_ci": [
+      -3.1,
+      -0.9
+    ]
+  },
+  "remove_demographics_bmi": {
+    "auroc": 71.4,
+    "delta_auroc_pct_pts": -9.1,
+    "delta_ci": [
+      -11.8,
+      -6.7
+    ]
+  },
+  "include_bronch_emph": {
+    "auroc": 80.5,
+    "delta_auroc_pct_pts": 0.0,
+    "delta_ci": [
+      -0.3,
+      0.4
+    ]
+  },
+  "post_bd_sensitivity": {
+    "n_train": 5739,
+    "n_test": 1447,
+    "n_test_pos": 101,
+    "test_prev_pct": 7.0,
+    "frozen_model_auroc": 79.7,
+    "frozen_model_auroc_ci": [
+      75.5,
+      84.0
+    ],
+    "retrained_model_auroc": 79.8,
+    "retrained_model_auroc_ci": [
+      75.5,
+      84.3
+    ],
+    "retrained_model_auprc": 27.0
+  }
+}
